@@ -11,12 +11,13 @@ public class ExceptionTeste03 {
     public static void main(String[] args) {
         lerArquivo();
     }
-    public static void  lerArquivo(){
-        try(Leitor01 leitor01 = new Leitor01(); Leitor02 leitor02 = new Leitor02()) {
+
+    public static void lerArquivo() {
+        try (Leitor01 leitor01 = new Leitor01(); Leitor02 leitor02 = new Leitor02()) {
 
 
-        }catch (Exception e){
-
+        } catch (Exception e) {
+            e.getMessage();
         }
     }
 
