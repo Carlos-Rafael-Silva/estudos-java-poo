@@ -9,13 +9,13 @@ public class RuntimeExceptionTeste04 {
     public static void main(String[] args) {
         //Multiplos catch
         try {
-            throw new RuntimeException();
+            throw new IllegalArgumentException("aRGUMENTO INVALIDO");
         } catch (IllegalArgumentException e) {
-            e.getMessage();
+            e.printStackTrace();
         } catch (ArithmeticException e) {
-            e.getMessage();
+            e.printStackTrace();
         } catch (NullPointerException e) {
-            e.getMessage();
+            e.printStackTrace();
         }
         try {
             capturarExecption();
